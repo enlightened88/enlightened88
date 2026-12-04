@@ -1,4 +1,4 @@
-# Андрій Шовкошитний
+
 
 ```
 building on-chain infrastructure · rust · solidity · move
